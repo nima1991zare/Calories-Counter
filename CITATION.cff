@@ -7,7 +7,7 @@ authors:
     given-names: Nima
     email: nima1991zare@gmail.com
     website: "https://nimabuild.podu.dev/"
-repository-code: "https://github.com/nimabuild/Calories-Counter"
+repository-code: "https://github.com/nima1991zare/Calories-Counter"
 url: "https://nimabuild.podu.dev/"
 abstract: "Calorie and nutrition tracking Flutter app - food diary, barcode scanner with OpenFoodFacts integration, custom foods and recipes, biometrics, trends and nutrition reports - by Nima Zare"
 keywords:
